@@ -1,2 +1,1 @@
 Ahmad Lodhi
-24
